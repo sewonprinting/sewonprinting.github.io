@@ -3,7 +3,7 @@
  *
  * 사용법:
  * 1. images/portfolio/ 폴더에 이미지를 넣습니다
- * 2. 파일명 형식: 카테고리명-번호.jpg (예: 메뉴판-1.jpg, 스프링제본-2.jpg)
+ * 2. 파일명 형식: 카테고리명-번호.webp (예: 메뉴판-1.webp, 스프링제본-2.webp)
  * 3. 터미널에서 실행: node scripts/generate-portfolio.js
  * 4. data/portfolio.json이 자동으로 업데이트됩니다
  */
@@ -100,7 +100,7 @@ function generatePortfolio() {
   if (invalidFiles.length > 0) {
     console.log('⚠️  잘못된 파일명 형식 (무시됨):');
     invalidFiles.forEach(file => console.log(`   - ${file}`));
-    console.log('   올바른 형식: 카테고리명-번호.jpg (예: 메뉴판-1.jpg)\n');
+    console.log('   올바른 형식: 카테고리명-번호.webp (예: 메뉴판-1.webp)\n');
   }
 
   // 카테고리 목록 생성 (정렬)
