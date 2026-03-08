@@ -517,6 +517,7 @@ a:hover {
 /* 히어로 비디오 배경 */
 .hero-video {
   background-color: #000;
+  overflow: hidden;
 }
 
 .hero-video-bg {
@@ -527,9 +528,11 @@ a:hover {
   min-height: 100%;
   width: auto;
   height: auto;
-  transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%) translateZ(0);
   z-index: 0;
   object-fit: cover;
+  will-change: transform;
+  backface-visibility: hidden;
 }
 
 .hero-video-overlay {

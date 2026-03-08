@@ -292,6 +292,41 @@ document.addEventListener('DOMContentLoaded', function() {
         muteToggle.setAttribute('aria-label', '음소거 해제');
       }
     });
+
+    // 페이지 로드 후 영상 재생 시작 (autoplay 대체)
+    function startHeroVideo() {
+      heroVideo.load();
+      heroVideo.play().catch(() => {
+        console.log('Hero video autoplay prevented by browser');
+      });
+    }
+
+    if (document.readyState === 'complete') {
+      startHeroVideo();
+    } else {
+      window.addEventListener('load', startHeroVideo);
+    }
+
+    // 탭이 숨겨지면 영상 일시정지 (CPU/GPU 절약)
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        heroVideo.pause();
+      } else {
+        heroVideo.play().catch(() => {});
+      }
+    });
+
+    // 스크롤로 히어로 영역을 벗어나면 일시정지
+    const heroObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          heroVideo.play().catch(() => {});
+        } else {
+          heroVideo.pause();
+        }
+      });
+    }, { threshold: 0.1 });
+    heroObserver.observe(heroVideo);
   }
 
   // 초기 스크롤 애니메이션 실행
