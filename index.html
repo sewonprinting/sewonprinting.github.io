@@ -357,8 +357,6 @@
   <!-- 푸터 -->
   <footer class="footer">
     <div class="container footer-content">
-      <!-- 방문자 수 카운터 (숨김 처리) -->
-      <span id="visitorCount" class="visually-hidden">로딩 중...</span>
       <div>
         <h3 class="footer-logo" data-i18n="footer.company_name">세원프린팅</h3>
         <p class="footer-description" data-i18n="footer.tagline">한 권의 책이라도 당신의 소중한 마음을 담아 빚어냅니다.</p>
@@ -424,59 +422,8 @@
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 
-  <!-- 방문자 수 스크립트 -->
-  <script>
-  function updateVisitorCount() {
-    var webAppUrl = "https://script.google.com/macros/s/AKfycbwwRzdIFxEUmgUpzRIxdf8uJPDkKOoDlt-qSxGGJjNNhesE_IrNZuckwIrkjEW5Djjf_Q/exec";
-    
-    // 백그라운드에서 방문자 수 카운팅 (화면에는 표시하지 않음)
-    console.log('방문자 카운터 실행 중...');
-    
-    // 먼저 일반 fetch 시도
-    fetch(webAppUrl)
-      .then(response => {
-        if (!response.ok) {
-          throw new Error('Network response was not ok');
-        }
-        return response.text();
-      })
-      .then(data => {
-        console.log('현재 방문수:', data);
-        // 화면에는 표시하지 않고 콘솔에만 로그 출력
-      })
-      .catch(error => {
-        console.log('Fetch 실패, JSONP 방식으로 재시도:', error);
-        // JSONP 방식으로 재시도
-        tryJSONP();
-      });
-  }
-  
-  function tryJSONP() {
-    var webAppUrl = "https://script.google.com/macros/s/AKfycbwwRzdIFxEUmgUpzRIxdf8uJPDkKOoDlt-qSxGGJjNNhesE_IrNZuckwIrkjEW5Djjf_Q/exec?callback=handleVisitorCount";
-    
-    var script = document.createElement('script');
-    script.src = webAppUrl;
-    script.onerror = function() {
-      console.error('JSONP 요청도 실패했습니다. 방문자 수 기능을 사용할 수 없습니다.');
-      // 스크립트 태그 제거
-      document.head.removeChild(script);
-    };
-    script.onload = function() {
-      // 성공적으로 로드되면 스크립트 태그 제거
-      document.head.removeChild(script);
-    };
-    document.head.appendChild(script);
-  }
-  
-  // JSONP 콜백 함수
-  function handleVisitorCount(data) {
-    console.log('현재 방문수:', data);
-    // 화면에는 표시하지 않고 콘솔에만 로그 출력
-  }
-  // 페이지 로드 시 및 필요에 따라 방문자 수를 업데이트합니다.
-  window.onload = updateVisitorCount;
-  // (선택 사항) 특정 이벤트 발생 시 업데이트:
-  // document.addEventListener('DOMContentLoaded', updateVisitorCount);
-  </script>
+  <!-- GoatCounter 방문자 분석 -->
+  <script data-goatcounter="https://sewonprinting.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

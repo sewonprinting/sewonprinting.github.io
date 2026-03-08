@@ -1974,11 +1974,6 @@ div[style] h3 {
   border: 0;
 }
 
-/* Visitor counter hidden */
-.visually-hidden {
-  display: none;
-}
-
 /* Text center utility */
 .text-center {
   text-align: center;
