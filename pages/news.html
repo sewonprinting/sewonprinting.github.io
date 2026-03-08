@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="news_page.page_title">소식 | 세원프린팅 - 인쇄·복사·제본 전문</title>
+  <meta name="description" data-i18n="news_page.page_description" content="세원프린팅의 최신 소식과 공지사항을 확인하세요.">
+  <meta name="keywords" content="세원프린팅, 소식, 공지사항, 인쇄, 제본">
+  <link rel="canonical" href="https://sewonprinting.github.io/pages/news.html">
+  <link rel="alternate" hreflang="ko" href="https://sewonprinting.github.io/pages/news.html">
+  <link rel="alternate" hreflang="en" href="https://sewonprinting.github.io/pages/news.html">
+
+  <!-- 폰트 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Nanum+Gothic:wght@400;700&family=KoPub+Batang:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- 스타일시트 -->
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <!-- 오로라 배경 효과 -->
+  <div class="aurora-container">
+    <div class="aurora"></div>
+    <div class="aurora"></div>
+    <div class="aurora"></div>
+  </div>
+
+  <!-- 헤더 -->
+  <header class="header">
+    <div class="container header-content">
+      <a href="../index.html" class="logo">
+        <img src="../images/sewon_logo.png" alt="세원 로고" width="60" height="60">
+        <span class="logo-text" data-i18n="footer.company_name">세원프린팅</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="메뉴 열기">
+        <svg width="24" height="24" viewBox="0 0 24 24">
+          <path fill="#1a3a5f" d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+        </svg>
+      </button>
+
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="../index.html" class="nav-link" data-i18n="navigation.home">홈</a>
+        </li>
+        <li class="nav-item">
+          <a href="services.html" class="nav-link" data-i18n="navigation.services">서비스</a>
+        </li>
+        <li class="nav-item">
+          <a href="portfolio.html" class="nav-link" data-i18n="navigation.portfolio">성과품</a>
+        </li>
+        <li class="nav-item">
+          <a href="news.html" class="nav-link active" data-i18n="navigation.news">소식</a>
+        </li>
+        <li class="nav-item">
+          <a href="location.html" class="nav-link" data-i18n="navigation.location">오시는길</a>
+        </li>
+        <li class="nav-item">
+          <a href="contact.html" class="nav-link" data-i18n="navigation.contact">문의하기</a>
+        </li>
+      </ul>
+
+      <!-- 언어 선택기 -->
+      <div class="language-switcher">
+        <button class="lang-btn active" data-lang="ko">한국어</button>
+        <button class="lang-btn" data-lang="en">English</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 페이지 제목 섹션 -->
+  <section class="page-header page-header-section">
+    <div class="container">
+      <h1 class="page-header-title" data-i18n="news_page.header_title">소식</h1>
+      <p class="page-header-subtitle" data-i18n="news_page.header_subtitle">세원프린팅의 최신 소식과 공지사항을 확인하세요.</p>
+    </div>
+  </section>
+
+  <!-- 소식 콘텐츠 -->
+  <section class="section">
+    <div class="container">
+      <div id="news-list"></div>
+      <div id="news-post" style="display: none;"></div>
+    </div>
+  </section>
+
+  <!-- 푸터 -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3 class="footer-logo" data-i18n="footer.company_name">세원프린팅</h3>
+        <p class="footer-description" data-i18n="footer.tagline">한 권의 책이라도 당신의 소중한 마음을 담아 빚어냅니다.</p>
+        <p class="footer-description" data-i18n="footer.expertise">출력, 복사, 제본 전문</p>
+      </div>
+
+      <div>
+        <h4 class="footer-title" data-i18n="footer.services_title">서비스</h4>
+        <ul class="footer-links">
+          <li class="footer-link"><a href="services.html#printing" data-i18n="footer.services.pod">POD 서비스</a></li>
+          <li class="footer-link"><a href="services.html#copying" data-i18n="footer.services.copying">복사 서비스</a></li>
+          <li class="footer-link"><a href="services.html#binding" data-i18n="footer.services.binding">제본 서비스</a></li>
+          <li class="footer-link"><a href="services.html#scanning" data-i18n="footer.services.scanning">스캔 서비스</a></li>
+          <li class="footer-link"><a href="services.html#catalog" data-i18n="footer.services.booklets">책자 제작</a></li>
+          <li class="footer-link"><a href="services.html#promotional" data-i18n="footer.services.printing">각종 인쇄물</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title" data-i18n="footer.contact_title">연락처</h4>
+        <ul class="footer-links">
+          <li class="footer-contact-item">
+            <svg class="footer-contact-icon" width="16" height="16" viewBox="0 0 24 24">
+              <path fill="#f27935" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+            </svg>
+            <span data-i18n="footer.address">서울 영등포구 영신로 30길 15</span>
+          </li>
+          <li class="footer-contact-item">
+            <svg class="footer-contact-icon" width="16" height="16" viewBox="0 0 24 24">
+              <path fill="#f27935" d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+            </svg>
+            <span data-i18n="location.phone">02-6015-3100 / 010-2093-8756</span>
+          </li>
+          <li class="footer-contact-item">
+            <svg class="footer-contact-icon" width="16" height="16" viewBox="0 0 24 24">
+              <path fill="#f27935" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+            <span data-i18n="location.email">eunyangp@hanmail.net</span>
+          </li>
+          <li class="footer-contact-item">
+            <svg class="footer-contact-icon" width="16" height="16" viewBox="0 0 24 24">
+              <path fill="#f27935" d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/>
+              <path fill="#f27935" d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+            </svg>
+            <span data-i18n="location.hours">평일 08:00 - 18:00</span>
+          </li>
+          <li class="footer-contact-item">
+            <svg class="footer-contact-icon" width="16" height="16" viewBox="0 0 24 24">
+              <path fill="#f27935" d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H8v-2h6v2zm3-4H8v-2h9v2zm0-4H8V7h9v2z"/>
+            </svg>
+            <a href="https://blog.naver.com/sewonprinting" target="_blank" rel="noopener noreferrer" style="color: rgba(255,255,255,0.7);">네이버 블로그</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p data-i18n="footer.copyright">&copy; 2025 세원프린팅. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- marked.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+  <!-- 자바스크립트 -->
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/news.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      newsManager.initialize();
+    });
+  </script>
+</body>
+</html>

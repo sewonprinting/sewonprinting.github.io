@@ -1996,6 +1996,183 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
+/* ==================== 소식(뉴스) 페이지 ==================== */
+.news-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.news-card {
+  display: block;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: var(--border-radius);
+  padding: 1.5rem 2rem;
+  box-shadow: var(--box-shadow);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.news-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  color: inherit;
+}
+
+.news-card-title {
+  margin: 0 0 0.75rem;
+  font-size: var(--font-lg);
+  color: var(--primary-color);
+}
+
+.news-card-date {
+  font-size: var(--font-sm);
+  color: var(--dark-gray);
+}
+
+.news-back-btn {
+  display: inline-flex;
+  align-items: center;
+  background: none;
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+  padding: 0.5rem 1.2rem;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-size: var(--font-base);
+  margin-bottom: 2rem;
+  transition: all 0.3s ease;
+}
+
+.news-back-btn:hover {
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+.news-post-content {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: var(--border-radius);
+  padding: 2rem;
+  box-shadow: var(--box-shadow);
+  line-height: 1.8;
+}
+
+.news-post-content h1 {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid var(--secondary-color);
+}
+
+.news-post-content h2 {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.news-post-content h3 {
+  font-size: 1.25rem;
+  color: var(--primary-color);
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.news-post-content p {
+  margin-bottom: 1rem;
+}
+
+.news-post-content ul,
+.news-post-content ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.news-post-content li {
+  margin-bottom: 0.5rem;
+}
+
+.news-post-content blockquote {
+  border-left: 4px solid var(--secondary-color);
+  margin: 1.5rem 0;
+  padding: 1rem 1.5rem;
+  background: rgba(242, 121, 53, 0.05);
+  border-radius: 0 var(--border-radius) var(--border-radius) 0;
+}
+
+.news-post-content code {
+  background: rgba(26, 58, 95, 0.08);
+  padding: 0.15rem 0.4rem;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+.news-post-content pre {
+  background: rgba(26, 58, 95, 0.08);
+  padding: 1rem 1.5rem;
+  border-radius: var(--border-radius);
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+.news-post-content pre code {
+  background: none;
+  padding: 0;
+}
+
+.news-post-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--border-radius);
+  margin: 1rem 0;
+}
+
+.news-post-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+.news-post-content th,
+.news-post-content td {
+  border: 1px solid #ddd;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+.news-post-content th {
+  background-color: rgba(26, 58, 95, 0.08);
+  font-weight: 700;
+}
+
+.news-post-content strong {
+  color: var(--primary-color);
+}
+
+.news-loading {
+  text-align: center;
+  padding: 3rem;
+  color: var(--dark-gray);
+  font-size: var(--font-lg);
+}
+
+.news-error {
+  text-align: center;
+  padding: 2rem;
+  color: var(--dark-gray);
+  font-size: var(--font-lg);
+}
+
+.news-empty {
+  text-align: center;
+  padding: 3rem;
+  color: var(--dark-gray);
+  font-size: var(--font-lg);
+}
+
 /* Responsive adjustments for new classes */
 @media (max-width: 768px) {
   .service-layout {
@@ -2038,5 +2215,17 @@ button:focus-visible {
 
   .page-header-section {
     padding: 5rem 0 2rem;
+  }
+
+  .news-list {
+    grid-template-columns: 1fr;
+  }
+
+  .news-post-content {
+    padding: 1.5rem;
+  }
+
+  .news-post-content h1 {
+    font-size: 1.5rem;
   }
 }

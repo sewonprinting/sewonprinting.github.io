@@ -13,6 +13,7 @@
       "services": "서비스", 
       "portfolio": "성과품",
       "location": "오시는길",
+      "news": "소식",
       "contact": "문의하기"
     },
     "hero": {
@@ -167,6 +168,12 @@
       "page_keywords": "세원프린팅, 인쇄 성과물, 포트폴리오, 제본 사례, 인쇄 사례",
       "header_title": "성과품",
       "header_subtitle": "세원프린팅에서 제작한 다양한 인쇄물들을 확인하세요. 고품질 인쇄와 정밀한 제본 기술로 완성된 결과물들입니다."
+    },
+    "news_page": {
+      "page_title": "소식",
+      "page_description": "세원프린팅의 최신 소식과 공지사항을 확인하세요.",
+      "header_title": "소식",
+      "header_subtitle": "세원프린팅의 최신 소식과 공지사항을 확인하세요."
     },
     "location_page": {
       "page_title": "오시는길",
@@ -348,6 +355,7 @@
       "services": "Services",
       "portfolio": "Portfolio", 
       "location": "Location",
+      "news": "News",
       "contact": "Contact"
     },
     "hero": {
@@ -502,6 +510,12 @@
       "page_keywords": "Sewon Printing, printing portfolio, portfolio, binding examples, printing cases",
       "header_title": "Portfolio",
       "header_subtitle": "Check out various printed materials created by Sewon Printing. These are results completed with high-quality printing and precise binding technology."
+    },
+    "news_page": {
+      "page_title": "News",
+      "page_description": "Check out the latest news and announcements from Sewon Printing.",
+      "header_title": "News",
+      "header_subtitle": "Check out the latest news and announcements from Sewon Printing."
     },
     "location_page": {
       "page_title": "Location",
