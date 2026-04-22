@@ -45,19 +45,17 @@ document.addEventListener('DOMContentLoaded', function() {
     const header = document.querySelector('.header');
     const scrollPosition = window.scrollY;
 
-    // 헤더 스크롤 스타일
+    // 헤더 스크롤 스타일 (Spotify dark theme)
     if (scrollPosition > 50) {
       header.classList.add('scrolled');
-      const scrollPercentage = Math.min(scrollPosition / 100, 1);
-      const opacity = 0.85 + (scrollPercentage * 0.15);
-      header.style.backgroundColor = `rgba(255, 255, 255, ${opacity})`;
+      header.style.backgroundColor = 'rgba(18, 18, 18, 0.98)';
       header.style.backdropFilter = 'blur(15px)';
-      header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.15)';
+      header.style.boxShadow = '0 1px 0 rgba(77, 77, 77, 0.5)';
     } else {
       header.classList.remove('scrolled');
-      header.style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
+      header.style.backgroundColor = 'rgba(18, 18, 18, 0.96)';
       header.style.backdropFilter = 'blur(12px)';
-      header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+      header.style.boxShadow = 'none';
     }
 
     // 오로라 스크롤 효과

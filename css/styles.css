@@ -2224,3 +2224,378 @@ button:focus-visible {
     font-size: 1.5rem;
   }
 }
+
+/* ============================================================
+   SPOTIFY DESIGN OVERRIDE
+   Dark immersive theme: near-black surfaces, Spotify Green accent
+   ============================================================ */
+
+/* --- Tokens --- */
+:root {
+  --sp-bg:        #121212;
+  --sp-surface:   #181818;
+  --sp-surface2:  #1f1f1f;
+  --sp-card:      #252525;
+  --sp-green:     #1ed760;
+  --sp-green-dark:#1db954;
+  --sp-text:      #ffffff;
+  --sp-muted:     #b3b3b3;
+  --sp-border:    #4d4d4d;
+  --sp-error:     #f3727f;
+  --sp-shadow-md: rgba(0,0,0,0.3) 0px 8px 8px;
+  --sp-shadow-lg: rgba(0,0,0,0.5) 0px 8px 24px;
+}
+
+/* --- Global reset to dark --- */
+*,
+*::before,
+*::after {
+  text-shadow: none !important;
+}
+
+html {
+  background-color: #121212 !important;
+}
+
+body {
+  background-color: var(--sp-bg) !important;
+  background-image: none !important;
+  color: var(--sp-text) !important;
+  font-family: 'Circular', 'Helvetica Neue', helvetica, arial, 'Hiragino Sans', sans-serif !important;
+}
+
+/* Kill aurora */
+.aurora-container { display: none !important; }
+
+/* --- Nav --- */
+.header {
+  background-color: rgba(18, 18, 18, 0.96) !important;
+  backdrop-filter: blur(12px) !important;
+  border-bottom: 1px solid var(--sp-border) !important;
+  box-shadow: none !important;
+}
+
+.logo-text,
+.logo span {
+  color: var(--sp-green) !important;
+}
+
+.nav-link {
+  color: var(--sp-muted) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1.4px !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--sp-text) !important;
+}
+
+.nav-menu {
+  background-color: var(--sp-surface) !important;
+}
+
+.lang-btn {
+  background-color: var(--sp-green) !important;
+  color: #000 !important;
+  border: none !important;
+  border-radius: 9999px !important;
+}
+
+.lang-btn:not(.active) {
+  background-color: transparent !important;
+  color: var(--sp-muted) !important;
+  border: 1px solid var(--sp-border) !important;
+}
+
+/* --- Sections --- */
+.section,
+section {
+  background-color: var(--sp-bg) !important;
+  background-image: none !important;
+}
+
+.section-alt {
+  background-color: var(--sp-surface) !important;
+}
+
+.section-title,
+.section-subtitle,
+h1, h2, h3, h4, h5, h6 {
+  color: var(--sp-text) !important;
+}
+
+p, li, span, label, td, th {
+  color: var(--sp-muted) !important;
+}
+
+/* --- Hero --- */
+.hero,
+.hero-video {
+  background-color: var(--sp-bg) !important;
+}
+
+/* Darken overlay to Spotify-dark cinematic */
+.hero-video-overlay {
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.85) 0%,
+    rgba(0, 0, 0, 0.6) 60%,
+    rgba(0, 0, 0, 0.3) 100%
+  ) !important;
+}
+
+.hero h1 {
+  font-size: 3rem !important;
+  font-weight: 700 !important;
+  color: var(--sp-text) !important;
+  letter-spacing: -0.5px !important;
+  text-shadow: none !important;
+}
+
+.hero p {
+  color: var(--sp-muted) !important;
+  font-size: 1rem !important;
+  text-shadow: none !important;
+}
+
+.hero-cta-group {
+  display: flex !important;
+  gap: 1rem !important;
+  flex-wrap: wrap !important;
+}
+
+/* --- Buttons --- */
+.btn {
+  border-radius: 9999px !important;
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1.4px !important;
+  border: none !important;
+  padding: 12px 32px !important;
+  cursor: pointer !important;
+  transition: background-color 0.15s, transform 0.1s !important;
+}
+
+.btn-primary,
+.btn:not(.btn-secondary):not(.btn-outline):not(.filter-btn):not(.lang-btn) {
+  background-color: var(--sp-green) !important;
+  color: #000000 !important;
+}
+
+.btn-primary:hover,
+.btn:not(.btn-secondary):not(.btn-outline):not(.filter-btn):not(.lang-btn):hover {
+  background-color: #1fdf64 !important;
+  transform: scale(1.02) !important;
+}
+
+.btn-secondary,
+.btn-outline {
+  background-color: transparent !important;
+  color: var(--sp-text) !important;
+  border: 1px solid var(--sp-muted) !important;
+}
+
+.btn-secondary:hover,
+.btn-outline:hover {
+  border-color: var(--sp-text) !important;
+}
+
+/* --- Cards --- */
+.card,
+.service-card,
+.review-card,
+.feature-card,
+.portfolio-item {
+  background-color: var(--sp-surface) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  box-shadow: var(--sp-shadow-md) !important;
+  color: var(--sp-text) !important;
+}
+
+.card:hover,
+.service-card:hover,
+.review-card:hover,
+.feature-card:hover {
+  background-color: var(--sp-surface2) !important;
+  box-shadow: var(--sp-shadow-lg) !important;
+}
+
+.card-title,
+.service-card h3,
+.feature-card h3,
+.review-card h4 {
+  color: var(--sp-text) !important;
+  font-weight: 700 !important;
+}
+
+.card-text,
+.service-card p,
+.feature-card p,
+.review-card p {
+  color: var(--sp-muted) !important;
+  font-size: 14px !important;
+}
+
+/* Service icons — green accent */
+.service-icon,
+.feature-icon {
+  color: var(--sp-green) !important;
+  fill: var(--sp-green) !important;
+}
+
+/* --- Services grid — 3-col dark cards --- */
+.services-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 16px !important;
+}
+
+.service-card {
+  padding: 1.5rem !important;
+}
+
+/* --- Portfolio --- */
+.portfolio-section,
+.portfolio-filter {
+  background-color: var(--sp-bg) !important;
+}
+
+.filter-btn {
+  background-color: var(--sp-surface2) !important;
+  color: var(--sp-muted) !important;
+  border-radius: 9999px !important;
+  border: none !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1.4px !important;
+  padding: 8px 16px !important;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background-color: var(--sp-green) !important;
+  color: #000000 !important;
+}
+
+/* --- FAQ accordion --- */
+.faq-item {
+  background-color: var(--sp-surface) !important;
+  border: 1px solid var(--sp-border) !important;
+  border-radius: 8px !important;
+  margin-bottom: 8px !important;
+}
+
+.faq-question {
+  color: var(--sp-text) !important;
+  font-weight: 700 !important;
+}
+
+.faq-answer {
+  color: var(--sp-muted) !important;
+}
+
+/* --- Forms & Inputs --- */
+input, textarea, select {
+  background-color: var(--sp-surface2) !important;
+  color: var(--sp-text) !important;
+  border: none !important;
+  border-radius: 4px !important;
+  box-shadow: rgb(18,18,18) 0px 1px 0px, rgb(124,124,124) 0px 0px 0px 1px inset !important;
+  padding: 12px 16px !important;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: 1px solid var(--sp-green) !important;
+  box-shadow: rgb(18,18,18) 0px 1px 0px, var(--sp-green) 0px 0px 0px 1px inset !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: var(--sp-muted) !important;
+}
+
+label {
+  color: var(--sp-muted) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+}
+
+/* --- Location / Map info card --- */
+.contact-info {
+  background-color: rgba(24, 24, 24, 0.92) !important;
+  backdrop-filter: blur(12px) !important;
+  border: 1px solid var(--sp-border) !important;
+  box-shadow: var(--sp-shadow-lg) !important;
+}
+
+.contact-title {
+  color: var(--sp-text) !important;
+  text-shadow: none !important;
+}
+
+.contact-list li,
+.contact-list span {
+  color: var(--sp-muted) !important;
+}
+
+/* --- Footer --- */
+footer,
+.footer {
+  background-color: var(--sp-surface) !important;
+  border-top: 1px solid var(--sp-border) !important;
+  color: var(--sp-muted) !important;
+}
+
+.footer a, footer a {
+  color: var(--sp-muted) !important;
+}
+
+.footer a:hover, footer a:hover {
+  color: var(--sp-text) !important;
+}
+
+/* --- Section headings accent line --- */
+.section-title::after {
+  background-color: var(--sp-green) !important;
+}
+
+/* --- Dividers & separators --- */
+hr, .divider {
+  border-color: var(--sp-border) !important;
+}
+
+/* --- Scroll-animation elements default visible on dark --- */
+.animate-on-scroll {
+  opacity: 1 !important;
+}
+
+/* --- Mobile overrides --- */
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .hero-title {
+    font-size: 2rem !important;
+  }
+
+  .hero-cta-group {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  .navbar {
+    background-color: var(--sp-bg) !important;
+  }
+
+  .nav-menu {
+    background-color: var(--sp-surface) !important;
+  }
+}
