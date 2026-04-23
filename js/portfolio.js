@@ -15,26 +15,28 @@ class PortfolioManager {
 
     // 카테고리별 설명 매핑
     this.categoryDescriptions = {
-      '메뉴판': ['칼라출력 + 코팅', '고급 코팅 마감', '다양한 사이즈 지원', '고급 마감 처리', '저렴한 메뉴판 제작'],
+      '메뉴판': ['칼라출력 + 코팅', '고급 코팅 마감', '다양한 사이즈 지원'],
       '스프링제본': ['앞뒤 PP필름 포함', '다양한 색상 선택 가능', '대량 주문 가능', '고급 표지 옵션', '내구성 높은 마감'],
       '무선제본': ['표지칼라 무광코팅', '책자형 제본', '고급 마감처리', '대량 제작 가능', '맞춤형 옵션'],
       '책자제작': ['대량시 표지 선택가능', '예약시 당일 작업 가능', '다양한 제본 방식', '맞춤형 표지 디자인', '고급 인쇄'],
-      '결산서.세무조정계산서': ['대량 제작 가능', '전문 제본', '회계사무소 납품'],
-      '제안서': ['고급 제본', '맞춤형 제작', '고급 표지 옵션', '기업 맞춤형'],
-      '도면출력제본': ['각종 도면 출력제본', '건축/인테리어 도면', '대형 출력 가능'],
-      '카드.초대장': ['중앙절취선 포함', '엽서타입', '맞춤형 디자인', '고급 용지'],
-      '팜플렛.전단지': ['고급 인쇄', '맞춤형 디자인', '대량 제작 가능'],
+      '세무조정계산서': ['대량 제작 가능', '전문 제본', '회계사무소 납품', '소량 제작 가능', '빠른 납기'],
+      '제안서': ['고급 제본', '맞춤형 제작', '고급 표지 옵션', '기업 맞춤형', '빠른 납기'],
+      '도면출력제본': ['각종 도면 출력제본', '건축/인테리어 도면', '대형 출력 가능', '정밀 출력'],
+      '중철제본': ['중철 스테이플 제본', '소책자 제작', '빠른 제본', '대량 제작 가능'],
+      '지명원': ['리플렛/브로셔 제작', '고급 인쇄', '다양한 용지 선택', '맞춤형 디자인', '대량 제작'],
       '포토폴리오': ['고급 제작', '맞춤형 디자인', '고급 용지 옵션'],
-      '탁상달력': ['고급 용지 옵션', '맞춤형 디자인', '기업 로고 인쇄'],
-      '대봉투': ['고급 용지 옵션', '맞춤형 사이즈', '대량 제작']
+      '포스터': ['대형 포스터 출력', '고해상도 인쇄', '다양한 사이즈'],
+      '악보': ['성가대/찬양대 악보', '전문 제본', '내구성 높은 마감', '대량 제작 가능'],
+      '기타': ['맞춤형 제작', '다양한 옵션', '고급 마감']
     };
 
     // 카테고리별 타이틀 매핑
     this.titleMap = {
-      '결산서.세무조정계산서': '세무조정계산서',
-      '카드.초대장': '카드/초대장',
-      '팜플렛.전단지': '팜플렛/전단지',
-      '도면출력제본': '도면 출력 제본'
+      '세무조정계산서': '세무조정계산서',
+      '도면출력제본': '도면 출력 제본',
+      '지명원': '지명원(리플렛/브로셔)',
+      '악보': '악보(성가대/찬양대)',
+      '중철제본': '중철제본'
     };
 
     // 영어 카테고리 매핑 (한국어 파일명 → 영어)
@@ -43,14 +45,15 @@ class PortfolioManager {
       '스프링제본': 'Spiral Binding',
       '무선제본': 'Perfect Binding',
       '책자제작': 'Booklet Production',
-      '결산서.세무조정계산서': 'Financial Statements & Tax Adjustment',
+      '세무조정계산서': 'Tax Adjustment Statements',
       '제안서': 'Proposals',
       '도면출력제본': 'Blueprint Printing & Binding',
-      '카드.초대장': 'Cards & Invitations',
-      '팜플렛.전단지': 'Pamphlets & Flyers',
+      '중철제본': 'Saddle Stitch Binding',
+      '지명원': 'Leaflets & Brochures',
       '포토폴리오': 'Portfolios',
-      '탁상달력': 'Desk Calendars',
-      '대봉투': 'Large Envelopes'
+      '포스터': 'Posters',
+      '악보': 'Sheet Music',
+      '기타': 'Others'
     };
 
     // 영어 타이틀 매핑
@@ -59,30 +62,32 @@ class PortfolioManager {
       '스프링제본': 'Spiral Binding',
       '무선제본': 'Perfect Binding',
       '책자제작': 'Booklet',
-      '결산서.세무조정계산서': 'Financial Statement',
+      '세무조정계산서': 'Tax Adjustment Statement',
       '제안서': 'Proposal',
       '도면출력제본': 'Blueprint Binding',
-      '카드.초대장': 'Card / Invitation',
-      '팜플렛.전단지': 'Pamphlet / Flyer',
+      '중철제본': 'Saddle Stitch',
+      '지명원': 'Leaflet / Brochure',
       '포토폴리오': 'Portfolio',
-      '탁상달력': 'Desk Calendar',
-      '대봉투': 'Large Envelope'
+      '포스터': 'Poster',
+      '악보': 'Sheet Music',
+      '기타': 'Others'
     };
 
     // 영어 설명 매핑
     this.enDescriptions = {
-      '메뉴판': ['Color printing + Lamination', 'Premium lamination finish', 'Various sizes available', 'Premium finish', 'Affordable menu boards'],
+      '메뉴판': ['Color printing + Lamination', 'Premium lamination finish', 'Various sizes available'],
       '스프링제본': ['Front/back PP film included', 'Various color options', 'Bulk orders available', 'Premium cover options', 'Durable finish'],
       '무선제본': ['Cover color matte coating', 'Booklet-style binding', 'Premium finish', 'Bulk production available', 'Custom options'],
       '책자제작': ['Cover selection for bulk orders', 'Same-day service with reservation', 'Various binding methods', 'Custom cover design', 'Premium printing'],
-      '결산서.세무조정계산서': ['Bulk production available', 'Professional binding', 'Accounting office supply'],
-      '제안서': ['Premium binding', 'Custom production', 'Premium cover options', 'Corporate custom'],
-      '도면출력제본': ['Various blueprint printing', 'Architecture/Interior blueprints', 'Large format available'],
-      '카드.초대장': ['Center perforation included', 'Postcard type', 'Custom design', 'Premium paper'],
-      '팜플렛.전단지': ['Premium printing', 'Custom design', 'Bulk production available'],
+      '세무조정계산서': ['Bulk production available', 'Professional binding', 'Accounting office supply', 'Small quantity available', 'Fast delivery'],
+      '제안서': ['Premium binding', 'Custom production', 'Premium cover options', 'Corporate custom', 'Fast delivery'],
+      '도면출력제본': ['Various blueprint printing', 'Architecture/Interior blueprints', 'Large format available', 'High precision printing'],
+      '중철제본': ['Saddle stitch binding', 'Booklet production', 'Fast binding', 'Bulk production available'],
+      '지명원': ['Leaflet/Brochure production', 'Premium printing', 'Various paper options', 'Custom design', 'Bulk production'],
       '포토폴리오': ['Premium production', 'Custom design', 'Premium paper options'],
-      '탁상달력': ['Premium paper options', 'Custom design', 'Corporate logo printing'],
-      '대봉투': ['Premium paper options', 'Custom sizes', 'Bulk production']
+      '포스터': ['Large format printing', 'High resolution printing', 'Various sizes'],
+      '악보': ['Choir sheet music', 'Professional binding', 'Durable finish', 'Bulk production available'],
+      '기타': ['Custom production', 'Various options', 'Premium finish']
     };
   }
 
@@ -173,45 +178,47 @@ class PortfolioManager {
     return { categories, items };
   }
 
-  // 포트폴리오 데이터 로드 (GitHub API 우선, 실패시 JSON 파일 사용)
+  // 포트폴리오 데이터 로드 (portfolio.json 우선, 실패시 GitHub API, 최종 백업)
   async loadData() {
+    const currentLang = window.i18nManager ? window.i18nManager.getCurrentLanguage() : 'ko';
+    const isPages = window.location.pathname.includes('/pages/');
+    const base = isPages ? '../data/' : 'data/';
+
+    // 1차: 언어별 JSON (portfolio-en.json 또는 portfolio.json)
+    const portfolioFile = currentLang === 'en' ? 'portfolio-en.json' : 'portfolio.json';
     try {
-      // 1차: GitHub API에서 이미지 폴더 직접 읽기
+      const response = await fetch(base + portfolioFile + '?t=' + Date.now());
+      if (response.ok) {
+        this.data = await response.json();
+        console.log('포트폴리오 JSON 데이터 로드 성공:', portfolioFile);
+        return this.data;
+      }
+    } catch (e) {}
+
+    // 2차: 영어 JSON이 없으면 한국어 JSON 폴백
+    if (currentLang === 'en') {
+      try {
+        const response = await fetch(base + 'portfolio.json?t=' + Date.now());
+        if (response.ok) {
+          this.data = await response.json();
+          console.log('한국어 portfolio.json 폴백 사용');
+          return this.data;
+        }
+      } catch (e) {}
+    }
+
+    // 3차: GitHub API
+    try {
       this.data = await this.loadFromGitHub();
-      console.log('GitHub API에서 포트폴리오 데이터 자동 생성 성공:', this.data);
+      console.log('GitHub API에서 포트폴리오 데이터 자동 생성 성공');
       return this.data;
     } catch (githubError) {
-      console.warn('GitHub API 로드 실패, JSON 파일로 대체:', githubError.message);
+      console.warn('GitHub API 로드 실패, 백업 데이터 사용:', githubError.message);
     }
 
-    try {
-      // 2차: portfolio.json 파일에서 로드
-      const currentLang = window.i18nManager ? window.i18nManager.getCurrentLanguage() : 'ko';
-      const currentPath = window.location.pathname;
-      let dataPath;
-      const portfolioFile = currentLang === 'en' ? 'portfolio-en.json' : 'portfolio.json';
-
-      if (currentPath.includes('/pages/')) {
-        dataPath = `../data/${portfolioFile}`;
-      } else {
-        dataPath = `data/${portfolioFile}`;
-      }
-
-      console.log('포트폴리오 데이터 로드 시도:', dataPath);
-      const response = await fetch(dataPath + '?t=' + Date.now());
-      if (!response.ok) {
-        throw new Error(`포트폴리오 데이터를 불러올 수 없습니다. Status: ${response.status}`);
-      }
-
-      this.data = await response.json();
-      console.log('포트폴리오 JSON 데이터 로드 성공:', this.data);
-      return this.data;
-    } catch (error) {
-      console.error('포트폴리오 데이터 로드 오류:', error);
-      this.data = this.getBackupData();
-      console.log('백업 데이터 사용');
-      return this.data;
-    }
+    this.data = this.getBackupData();
+    console.log('백업 데이터 사용');
+    return this.data;
   }
 
   // 백업 데이터 가져오기
