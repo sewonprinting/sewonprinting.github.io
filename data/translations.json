@@ -17,8 +17,12 @@
       "contact": "문의하기"
     },
     "hero": {
-      "title": "한 권의 책이라도 당신의 소중한 마음을 담아 제작해 드립니다.",
-      "subtitle": "세원프린팅은 영등포에 위치한 인쇄·복사·제본 전문 업체입니다. 최고의 품질과 빠른 서비스로 고객님의 모든 요구사항을 충족해드립니다.",
+      "eyebrow": "영등포 인쇄·제본 전문",
+      "title": "소량도 꼼꼼하게, 급한 작업도 신속하게!",
+      "subtitle": "제안서 · 보고서 · 회의자료 · 책자 · 메뉴판 디지털 컬러 인쇄부터 고급 제본까지 한 권부터 필요한 수량만큼, 세원프린팅",
+      "subtitle_line1": "제안서 · 보고서 · 회의자료 · 책자 · 메뉴판",
+      "subtitle_line2": "디지털 컬러 인쇄부터 고급 제본까지",
+      "subtitle_highlight": "한 권부터 필요한 수량만큼, 세원프린팅",
       "btn_contact": "문의하기",
       "btn_services": "서비스 살펴보기"
     },
@@ -359,8 +363,12 @@
       "contact": "Contact"
     },
     "hero": {
-      "title": "We create even a single book with your precious heart.",
-      "subtitle": "Sewon Printing is a professional printing, copying, and binding company located in Yeongdeungpo. We meet all your requirements with the highest quality and fast service.",
+      "eyebrow": "Yeongdeungpo Printing & Binding Specialist",
+      "title": "Meticulous on Small Orders, Fast on Urgent Jobs!",
+      "subtitle": "Proposals · Reports · Meeting Materials · Booklets · Menus — From digital color printing to premium binding, as many copies as you need, starting from a single book.",
+      "subtitle_line1": "Proposals · Reports · Meeting Materials · Booklets · Menus",
+      "subtitle_line2": "From digital color printing to premium binding",
+      "subtitle_highlight": "From a single book to any quantity you need, Sewon Printing",
       "btn_contact": "Contact Us",
       "btn_services": "Explore Services"
     },
