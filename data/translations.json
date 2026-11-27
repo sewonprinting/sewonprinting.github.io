@@ -28,6 +28,7 @@
     },
     "services": {
       "title": "주요 서비스",
+      "subtitle": "최신 디지털 인쇄 장비와 숙련된 제본 기술로 비즈니스와 개인 프로젝트의 완성도를 높입니다.",
       "pod": {
         "title": "POD 서비스",
         "description": "Print on Demand 맞춤형 소량 출판(인쇄) 서비스를 제공합니다. 디지털 인쇄를 활용해서 다양한 요구를 반영하여 소량 제품도 제작해 드립니다."
@@ -53,13 +54,42 @@
         "description": "전단지, 소형간행물, 안내지 등 소비자의 요구에 맞춰 고화질 출력물을 제공해 드립니다."
       },
       "ai_image": {
-        "title": "🤖 AI 이미지 제작",
+        "title": "AI 이미지 제작",
         "description": "최신 AI 기술로 맞춤형 이미지를 생성합니다. 로고, 포스터, 일러스트 등 다양한 디자인을 빠르고 합리적인 가격으로 제작해 드립니다."
       },
       "more_btn": "서비스 더 알아보기"
     },
+    "metrics": {
+      "m1_unit": "권~",
+      "m1_label": "단 한 권부터 소량 POD",
+      "m1_desc": "필요한 수량만큼 합리적인 맞춤 제작",
+      "m2_label": "전문 인쇄·제본 품목",
+      "m2_desc": "무선·스프링·중철·도면·세무조정계산서",
+      "m3_label": "사전 파일 검수 및 마감",
+      "m3_desc": "색감·여백·제본 상태까지 꼼꼼한 체크",
+      "m4_label": "온라인 파일 접수",
+      "m4_desc": "이메일·카카오톡 오픈채팅 상시 접수"
+    },
+    "process": {
+      "title": "간편하고 체계적인 제작 프로세스",
+      "subtitle": "파일 전송부터 정밀 인쇄, 마감 제본까지 빠르고 정확하게 진행합니다.",
+      "step1_title": "파일 접수 · 문의",
+      "step1_desc": "이메일, 카카오톡 오픈채팅 또는 직접 방문을 통해 PDF·오피스 파일을 간편하게 접수하세요.",
+      "step2_title": "사양 상담 · 사전 검수",
+      "step2_desc": "용지, 제본 방식, 수량, 납기 일정을 확인하고 출력 전 여백과 해상도를 꼼꼼히 검수합니다.",
+      "step3_title": "정밀 인쇄 · 고급 제본",
+      "step3_desc": "선명한 디지털 컬러·흑백 출력 후 무선, 스프링, 중철 등 용도에 맞는 제본으로 마감합니다.",
+      "step4_title": "신속 출고 · 방문 픽업",
+      "step4_desc": "완성된 결과물을 안전하게 포장하여 매장 픽업(사무실 앞 정차 가능) 또는 택배로 전달합니다."
+    },
+    "cta_banner": {
+      "title": "급한 출력이나 맞춤 제본이 필요하신가요?",
+      "desc": "파일과 수량만 알려주시면 최적의 용지와 제본 방식, 예상 납기까지 빠르게 안내해 드립니다.",
+      "kakao": "카카오톡 빠른 상담"
+    },
     "portfolio": {
       "title": "성과품 갤러리",
+      "subtitle": "세원프린팅에서 직접 제작한 실제 인쇄·제본 결과물을 확인해 보세요.",
       "more_btn": "성과품 더보기"
     },
     "location": {
@@ -68,7 +98,8 @@
       "phone": "02-6015-3100 / 010-2093-8756",
       "email": "eunyangp@hanmail.net",
       "hours": "평일 08:00 - 18:00",
-      "description": "영등포 타임스퀘어 건너편 영등포소방서 안쪽 부근에 위치하고 있습니다.<br>사무실 앞 잠시 정차 가능합니다!",
+      "description": "영등포 타임스퀘어 건너편 영등포소방서 안쪽 부근에 위치하고 있습니다. 사무실 앞 잠시 정차 가능합니다.",
+      "blog_link": "네이버 블로그 바로가기",
       "detail_btn": "상세 위치 보기"
     },
     "footer": {
@@ -77,7 +108,7 @@
       "expertise": "출력, 복사, 제본 전문",
       "services_title": "서비스",
       "contact_title": "연락처",
-      "copyright": "© 2025 세원프린팅. All Rights Reserved.",
+      "copyright": "© 2026 세원프린팅. All Rights Reserved.",
       "address": "서울 영등포구 영신로 30길 15",
       "services": {
         "pod": "POD 서비스",
@@ -374,6 +405,7 @@
     },
     "services": {
       "title": "Main Services",
+      "subtitle": "Elevate your business and personal projects with modern digital printing and precision binding.",
       "pod": {
         "title": "POD Service",
         "description": "We provide Print on Demand customized small-volume publishing (printing) services. Using digital printing, we create small-volume products reflecting various requirements."
@@ -399,13 +431,42 @@
         "description": "We provide high-quality printed outputs including flyers, small publications, guides, etc. according to consumer requirements."
       },
       "ai_image": {
-        "title": "🤖 AI Image Creation",
+        "title": "AI Image Creation",
         "description": "Create custom images with cutting-edge AI technology. We produce various designs including logos, posters, and illustrations quickly and at reasonable prices."
       },
       "more_btn": "Learn More About Services"
     },
+    "metrics": {
+      "m1_unit": "+",
+      "m1_label": "POD From a Single Copy",
+      "m1_desc": "Tailored printing for the exact quantity you need",
+      "m2_label": "Specialized Categories",
+      "m2_desc": "Perfect, spiral, saddle stitch, blueprints & tax filings",
+      "m3_label": "Pre-Print Quality Check",
+      "m3_desc": "Thorough inspection of color, margins & finishing",
+      "m4_label": "Online File Submission",
+      "m4_desc": "24/7 intake via Email & KakaoTalk Open Chat"
+    },
+    "process": {
+      "title": "Streamlined Production Workflow",
+      "subtitle": "From file submission to precision printing and finishing — fast, accurate, and reliable.",
+      "step1_title": "File Intake & Inquiry",
+      "step1_desc": "Send your PDF or Office files easily via email, KakaoTalk Open Chat, or in-person visit.",
+      "step2_title": "Consultation & Pre-Check",
+      "step2_desc": "We confirm paper stock, binding type, quantity, and deadline while inspecting margins and resolution.",
+      "step3_title": "Precision Print & Binding",
+      "step3_desc": "High-definition color or B&W printing finished with perfect, spiral, or saddle-stitch binding.",
+      "step4_title": "Fast Pickup & Delivery",
+      "step4_desc": "Carefully packed for quick store pickup (short parking available) or courier delivery."
+    },
+    "cta_banner": {
+      "title": "Need Urgent Printing or Custom Binding?",
+      "desc": "Share your file and quantity — we will recommend the best paper, binding, and turnaround time.",
+      "kakao": "KakaoTalk Quick Chat"
+    },
     "portfolio": {
       "title": "Portfolio Gallery",
+      "subtitle": "Explore real printing and binding works crafted directly by Sewon Printing.",
       "more_btn": "View More Portfolio"
     },
     "location": {
@@ -414,7 +475,8 @@
       "phone": "02-6015-3100 / 010-2093-8756",
       "email": "eunyangp@hanmail.net",
       "hours": "Weekdays 08:00 - 18:00",
-      "description": "Located near the inner area of Yeongdeungpo Fire Station, across from Yeongdeungpo Times Square.<br>Brief parking available in front of the office!",
+      "description": "Located near Yeongdeungpo Fire Station, across from Yeongdeungpo Times Square. Brief parking available in front of the office.",
+      "blog_link": "Visit Naver Blog",
       "detail_btn": "View Detailed Location"
     },
     "footer": {
@@ -423,7 +485,7 @@
       "expertise": "Professional Printing, Copying & Binding",
       "services_title": "Services",
       "contact_title": "Contact",
-      "copyright": "© 2025 Sewon Printing. All Rights Reserved.",
+      "copyright": "© 2026 Sewon Printing. All Rights Reserved.",
       "address": "15 Yeongsin-ro 30-gil, Yeongdeungpo-gu, Seoul",
       "services": {
         "pod": "POD Service",
